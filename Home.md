@@ -57,7 +57,7 @@ GitPlusConfiguration gitPlusConfiguration = new GitPlusConfiguration()
 
 ```
 
-# `ChangeLogConfiguration` Examples
+# ChangeLogConfiguration Examples
 
 ## Change versions generated and output target
 ```
@@ -70,7 +70,7 @@ ChangeLogConfiguration changeLogConfiguration= new ChangeLogConfiguration()
 ```
 ### Explanation
 
-The defaults for `ChangeLogConfiguration` will work as they are, but this example demonstrates:
+The defaults for `ChangeLogConfiguration` will work as they are, but this example:
 
 - starts the change log at version "1.3.9" and outputs no more than 3 versions
 - outputs to the project build directory (the default is the wiki root directory)
