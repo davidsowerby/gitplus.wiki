@@ -2,6 +2,17 @@
 # Change Log for gitplus
 
 
+## [0.9.13](https://github.com/davidsowerby/gitplus/tree/0.9.13)(2016-04-10)
+
+### Summary
+
+- Push change log to remote wiki
+
+
+### Enhancements
+- [40](https://github.com/davidsowerby/gitplus/issues/40) Automatically push changelog to wiki
+
+
 ## [0.9.12](https://github.com/davidsowerby/gitplus/tree/0.9.12)(2016-04-10)
 
 ### Summary
