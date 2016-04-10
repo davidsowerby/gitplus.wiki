@@ -6,7 +6,7 @@
 
 ## Minimal Example for generating Change Log
 
-This will use default configuration, which use an existing local code repository and generate a change log in to  the local wiki repository.  That of course means that you must have already cloned the wiki - it also needs to be a directory parallel to the code repository.  
+This example uses default configuration, using an existing local code repository from which to generate a change log in to the local wiki repository.  That of course means that you must have already cloned the wiki - it also needs to be a directory parallel to the code repository.  
 
 See the configuration examples for alternative ways of setting it up.
 
