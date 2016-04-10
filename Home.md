@@ -35,8 +35,24 @@ GitPlusConfiguration gitPlusConfiguration = new GitPlusConfiguration()
 
 ## Clone a remote repository - pull if clone already exists
 
->GitPlusConfiguration gitPlusConfiguration = new GitPlusConfiguration()
+```
+GitPlusConfiguration gitPlusConfiguration = new GitPlusConfiguration()
                 .remoteRepoFullName('davidsowerby/dummy')
                 .cloneRemote(true)
                 .cloneExistsResponse(PULL)
                 .projectDirParent(myGitDir)
+```
+
+## Clone a remote repository - delete clone if clone already exists
+
+There is a protection mechanism to try and avoid deleting something that should not be deleted, so before an existing clone is deleted it is checked against your implementation of `FileDeleteApprover`:
+
+```
+GitPlusConfiguration gitPlusConfiguration = new GitPlusConfiguration()
+                .remoteRepoFullName('davidsowerby/dummy')
+                .cloneRemote(true)
+                .cloneExistsResponse(DELETE)
+                .fileDeleteApprover(new MyFileDeleteApprover())
+                .projectDirParent(myGitDir)
+
+```
