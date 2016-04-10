@@ -1,8 +1,29 @@
 # Introduction
 
+## Construction and Execution
+
+`GitPlus` requires a `GitPlusConfiguration` and the `ChangeLog` requires a `ChangeLogConfiguration`
+
+## Minimal Example for generating Change Log
+
+This will use default configuration, which use an existing local code repository and generate a change log in to  the local wiki repository.  That of course means that you must have already cloned the wiki - it also needs to be a directory parallel to the code repository.  
+
+See the configuration examples for alternative ways of setting it up.
+
+```
+File userHome = new File(System.getProperty('user.home'))
+File projectDir = new File(userHome, 'git/gitplus')
+GitPlusConfiguration gitPlusConfiguration = new GitPlusConfiguration()
+        .remoteRepoFullName('davidsowerby/gitplus').projectDir(projectDir)
+GitPlus gitPlus = new GitPlus(gitPlusConfiguration, new GitLocalProvider())
+ChangeLogConfiguration changeLogConfiguration = new ChangeLogConfiguration()
+ChangeLog changeLog = new ChangeLog(gitPlus, changeLogConfiguration)
+```
+
+# Configuration
 Example configurations for Git related tasks and Change Log generation are given below.  
 
-For the detail of each of the two main areas of configuration, please refer to [`GitPlusConfiguration`](https://github.com/davidsowerby/gitplus/wiki/GitPlusConfiguration) for Git related tasks, and [`ChangeLogConfiguration`](https://github.com/davidsowerby/gitplus/wiki/ChangeLogConfiguration) for the change log generation.
+For the detailed options, please refer to [`GitPlusConfiguration`](https://github.com/davidsowerby/gitplus/wiki/GitPlusConfiguration) for Git related tasks, and [`ChangeLogConfiguration`](https://github.com/davidsowerby/gitplus/wiki/ChangeLogConfiguration) for the change log generation.
 
 # GitPlusConfiguration Examples
 
