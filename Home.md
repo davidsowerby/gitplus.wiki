@@ -11,13 +11,14 @@ This example uses default configuration, using an existing local code repository
 See the configuration examples for alternative ways of setting it up.
 
 ```
-File userHome = new File(System.getProperty('user.home'))
-File projectDir = new File(userHome, 'git/gitplus')
+File userHome = new File(System.getProperty("user.home"));
+File projectDir = new File(userHome, "git/gitplus");
 GitPlusConfiguration gitPlusConfiguration = new GitPlusConfiguration()
-        .remoteRepoFullName('davidsowerby/gitplus').projectDir(projectDir)
-GitPlus gitPlus = new GitPlus(gitPlusConfiguration, new GitLocalProvider())
-ChangeLogConfiguration changeLogConfiguration = new ChangeLogConfiguration()
-ChangeLog changeLog = new ChangeLog(gitPlus, changeLogConfiguration)
+        .remoteRepoFullName("davidsowerby/gitplus").projectDir(projectDir);
+GitPlus gitPlus = new GitPlus(gitPlusConfiguration, new GitLocalProvider());
+ChangeLogConfiguration changeLogConfiguration = new ChangeLogConfiguration();
+ChangeLog changeLog = new ChangeLog(gitPlus, changeLogConfiguration);
+changeLog.createChangeLog()
 ```
 
 # Configuration
