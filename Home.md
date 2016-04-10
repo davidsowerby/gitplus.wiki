@@ -30,7 +30,7 @@ GitPlusConfiguration gitPlusConfiguration = new GitPlusConfiguration()
 - `remoteRepoFullName` also sets the project name
 - `MyProjectCreator` is your own implementation of `ProjectCreator` - contributions of standard project structures would be welcome
 - `useWiki` seems obvious, but there is a [limitation](https://github.com/davidsowerby/gitplus#limitations)
-- `mergeIssueLabels(true) causes your defined set of issue labels to be applied to the new remote repository
+- `mergeIssueLabels(true)` causes your defined set of issue labels to be applied to the new remote repository
 - `projectDirParent` is the parent directory for the local project
 
 ## Clone a remote repository - pull if clone already exists
