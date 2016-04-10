@@ -1,5 +1,5 @@
 # Properties location
-Properties are loaded by default from the gradle.properties file in the ./gradle folder of the user home directory.  This can be changed by configuring `FileBuildPropertiesLoader`, or providing a different implementation of BuildPropertiesLoader.
+Properties are loaded by default from the gradle.properties file in the ./gradle folder of the user home directory.  This can be changed by configuring `FileBuildPropertiesLoader`, or providing a different implementation of `BuildPropertiesLoader`.
 
 GitPlus requires the following properties:
 
