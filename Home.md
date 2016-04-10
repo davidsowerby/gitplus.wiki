@@ -56,3 +56,22 @@ GitPlusConfiguration gitPlusConfiguration = new GitPlusConfiguration()
                 .projectDirParent(myGitDir)
 
 ```
+
+# Examples for `ChangeLogConfiguration`
+
+## Change versions generated and output target
+```
+ChangeLogConfiguration changeLogConfiguration= new ChangeLogConfiguration()
+        .fromVersion("1.3.9")
+        .numberOfVersions(3)
+        .outputDirectory(PROJECT_BUILD_ROOT)
+        .labelGroups(myLabelGroups)
+
+```
+### Explanation
+
+The defaults for `ChangeLogConfiguration` will work as they are, but this example demonstrates:
+
+- starts the change log at version "1.3.9" and outputs no more than 3 versions
+- outputs to the project build directory (the default is the wiki root directory)
+- defines your own grouping of issue labels to headings within the change log
