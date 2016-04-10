@@ -1,3 +1,33 @@
 # Introduction
 
-Example configurations for Git related tasks and Change Log generation are given below.  For the detail of each of the two main areas of configuration, please refer to [`GitPlusConfiguration`](https://github.com/davidsowerby/gitplus/wiki/GitPlusConfiguration) for Git related tasks, and [`ChangeLogConfiguration`](https://github.com/davidsowerby/gitplus/wiki/ChangeLogConfiguration) for the change log generation.
+Example configurations for Git related tasks and Change Log generation are given below.  
+
+For the detail of each of the two main areas of configuration, please refer to [`GitPlusConfiguration`](https://github.com/davidsowerby/gitplus/wiki/GitPlusConfiguration) for Git related tasks, and [`ChangeLogConfiguration`](https://github.com/davidsowerby/gitplus/wiki/ChangeLogConfiguration) for the change log generation.
+
+# Examples for GitPlusConfiguration
+
+## Create a completely new project
+
+This configuration would generate a project in a local Git repo with master and develop branches, create a new remote repository with defined issues labels, and push the local repo to remote.
+
+```
+GitPlusConfiguration gitPlusConfiguration = new GitPlusConfiguration()
+                .remoteRepoFullName('davidsowerby/dummy')
+                .createLocalRepo(true)
+                .createProject(true)
+                .projectCreator(new MyProjectCreator())
+                .createRemoteRepo(true)
+                .publicProject(true)
+                .projectDirParent(temp)
+                .useWiki(true)
+                .mergeIssueLabels(true)
+                .issueLabels(myIssueLabelsMap)
+
+```
+
+## Explanation
+
+- `remoteRepoFullName` also sets the project name
+- `MyProjectCreator` is your own implementation of `ProjectCreator` - contributions of standard project structures would be welcome
+- `useWiki` seems obvious, but there is a [limitation](https://github.com/davidsowerby/gitplus#limitations)
+- `mergeIssueLabels(true) causes your defined set of issue labels to be applied to the new remote repoository
