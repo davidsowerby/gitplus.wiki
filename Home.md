@@ -2,9 +2,9 @@
 
 ## Construction and Execution
 
-`GitPlus` requires a `GitPlusConfiguration` and the `ChangeLog` requires a `ChangeLogConfiguration`
+`GitPlus` has a parameterless constructor, and provides a default `GitPlusConfiguration`, which must then be configured.
 
-The `ChangeLog` needs `GitPlus`
+The `ChangeLog` requires a `ChangeLogConfiguration` and `GitPlus`
 
 ## Minimal Example for generating Change Log
 
@@ -15,9 +15,10 @@ See the configuration examples for alternative ways of setting it up.
 ```
 File userHome = new File(System.getProperty("user.home"));
 File projectDir = new File(userHome, "git/gitplus");
-GitPlusConfiguration gitPlusConfiguration = new GitPlusConfiguration()
-        .remoteRepoFullName("davidsowerby/gitplus").projectDir(projectDir);
-GitPlus gitPlus = new GitPlus(gitPlusConfiguration, new GitLocalProvider());
+GitPlus gitPlus = new GitPlus();
+gitPlus.getConfiguration()
+    .remoteRepoFullName("davidsowerby/gitplus")
+    .projectDir(projectDir);
 ChangeLogConfiguration changeLogConfiguration = new ChangeLogConfiguration();
 ChangeLog changeLog = new ChangeLog(gitPlus, changeLogConfiguration);
 changeLog.createChangeLog()
@@ -35,7 +36,8 @@ For the detailed options, please refer to [`GitPlusConfiguration`](https://githu
 This configuration would generate a project in a local Git repo with master and develop branches, create a new remote repository with defined issues labels, and push the local repo to remote.
 
 ```
-GitPlusConfiguration gitPlusConfiguration = new GitPlusConfiguration()
+GitPlus gitPlus = new GitPlus();
+gitPlus.getConfiguration()
                 .remoteRepoFullName('davidsowerby/dummy')
                 .createLocalRepo(true)
                 .createProject(true)
@@ -60,7 +62,8 @@ GitPlusConfiguration gitPlusConfiguration = new GitPlusConfiguration()
 ## Clone a remote repository - pull if clone already exists
 
 ```
-GitPlusConfiguration gitPlusConfiguration = new GitPlusConfiguration()
+GitPlus gitPlus = new GitPlus();
+gitPlus.getConfiguration()
                 .remoteRepoFullName('davidsowerby/dummy')
                 .cloneRemote(true)
                 .cloneExistsResponse(PULL)
@@ -72,7 +75,8 @@ GitPlusConfiguration gitPlusConfiguration = new GitPlusConfiguration()
 There is a protection mechanism to try and avoid deleting something that should not be deleted, so before an existing clone is deleted it is checked against your implementation of `FileDeleteApprover`:
 
 ```
-GitPlusConfiguration gitPlusConfiguration = new GitPlusConfiguration()
+GitPlus gitPlus = new GitPlus();
+gitPlus.getConfiguration()
                 .remoteRepoFullName('davidsowerby/dummy')
                 .cloneRemote(true)
                 .cloneExistsResponse(DELETE)
