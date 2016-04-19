@@ -2,6 +2,28 @@
 # Change Log for gitplus
 
 
+## [current build](https://github.com/davidsowerby/gitplus/tree/develop)(2016-04-19)
+
+### Summary
+
+- Documentation copied
+
+
+## [0.9.16](https://github.com/davidsowerby/gitplus/tree/0.9.16)(2016-04-19)
+
+### Summary
+
+- GitPlus parameterless constructor
+- Updated to groovy 2.4.4
+- Refactored and build updated
+
+
+### Tasks
+- [43](https://github.com/davidsowerby/gitplus/issues/43) Refactor to uk.q3c.build
+- [45](https://github.com/davidsowerby/gitplus/issues/45) Update to groovy 2.4.4
+- [46](https://github.com/davidsowerby/gitplus/issues/46) Provide parameterless constructor
+
+
 ## [0.9.13](https://github.com/davidsowerby/gitplus/tree/0.9.13)(2016-04-10)
 
 ### Summary
