@@ -2,7 +2,7 @@
 # Change Log for gitplus
 
 
-## [current build](https://github.com/davidsowerby/gitplus/tree/develop)(2016-04-19)
+## [current build](https://github.com/davidsowerby/gitplus/tree/develop) (2016-04-19)
 
 ### Summary
 
@@ -233,4 +233,3 @@
 ### Tasks
 - [2](https://github.com/davidsowerby/gitplus/issues/2) Changelog groups by label
 - [3](https://github.com/davidsowerby/gitplus/issues/3) User defined label groups
-
