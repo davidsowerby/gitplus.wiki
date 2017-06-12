@@ -2,6 +2,30 @@
 # Change Log for gitPlus
 
 
+# [0.27.1.0.79b9406](https://github.com/davidsowerby/gitPlus/tree/0.27.1.0.79b9406) (2017-06-12)
+
+## Summary
+
+- Bintray user defined
+- Disabled merge to master - failed for no obvious reason, manual merge succeeded
+
+
+## Issues closed
+   None
+
+## Detail
+
+Bintray user defined
+
+
+---
+
+Disabled merge to master - failed for no obvious reason, manual merge succeeded
+
+
+---
+---
+
 # [0.27.1.0.cbe99aa](https://github.com/davidsowerby/gitPlus/tree/0.27.1.0.cbe99aa) (2017-06-12)
 
 ## Summary
@@ -1571,71 +1595,6 @@ Fix [23](https://github.com/davidsowerby/gitplus/issues/23) and Fix [22](https:/
 
 GitPlus.createFullSetup combines creation of local and remote repos, setting origin etc
  This simplified fixing the integration tests
-
-
----
----
-
-# [0.2.2](https://github.com/davidsowerby/gitPlus/tree/0.2.2) (2016-03-26)
-
-## Summary
-
-- Fix [1](https://github.com/davidsowerby/gitplus/issues/1) README added
-- Fix [19](https://github.com/davidsowerby/gitplus/issues/19) Unit test coverage 95%
-- Fix [15](https://github.com/davidsowerby/gitplus/issues/15) Issues sorted by number
-- Fix [16](https://github.com/davidsowerby/gitplus/issues/16) Removed 'Issues' heading
-- Fix [20](https://github.com/davidsowerby/gitplus/issues/20) Corrected to include tagged commits
-
-
-## Issues closed
-
-### Fixes
-- [20](https://github.com/davidsowerby/gitplus/issues/20) Tagged commits missed from output
- 
-
-### Quality
-- [19](https://github.com/davidsowerby/gitplus/issues/19) Improve Unit testing
- 
-
-### Enhancements
-- [15](https://github.com/davidsowerby/gitplus/issues/15) Sort by issue number
-- [16](https://github.com/davidsowerby/gitplus/issues/16) Suppress "Issues" heading when there are no issues
- 
-
-### Documentation
-- [1](https://github.com/davidsowerby/gitplus/issues/1) Add ReadMe
- 
-
-
-## Detail
-
-Fix [1](https://github.com/davidsowerby/gitplus/issues/1) README added
-
-
----
-
-Fix [19](https://github.com/davidsowerby/gitplus/issues/19) Unit test coverage 95%
-
-Added FileUtils to compare output file with reference
-
-
----
-
-Fix [15](https://github.com/davidsowerby/gitplus/issues/15) Issues sorted by number
-
-Within each group, issues sorted in ascending number order, using TreeSet and implementing Comparable on Issue
-
-
----
-
-Fix [16](https://github.com/davidsowerby/gitplus/issues/16) Removed 'Issues' heading
-
-Looks better without it
-
-
----
-
-Fix [20](https://github.com/davidsowerby/gitplus/issues/20) Corrected to include tagged commits
 
 
 ---
