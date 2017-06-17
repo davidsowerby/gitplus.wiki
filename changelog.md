@@ -2,6 +2,24 @@
 # Change Log for gitPlus
 
 
+# [0.27.2.0.f5f8f0e](https://github.com/davidsowerby/gitPlus/tree/0.27.2.0.f5f8f0e) (2017-06-12)
+
+## Summary
+
+- Update kaytee-plugin to 0.11.3.0
+
+
+## Issues closed
+   None
+
+## Detail
+
+Update kaytee-plugin to 0.11.3.0
+
+
+---
+---
+
 # [0.27.1.0.79b9406](https://github.com/davidsowerby/gitPlus/tree/0.27.1.0.79b9406) (2017-06-12)
 
 ## Summary
@@ -1554,47 +1572,6 @@ Pull requests are captured separately from GitHub issues, but merged back into t
 ---
 
 Fix [21](https://github.com/davidsowerby/gitplus/issues/21) Issues in Change Log grouped in same order as configured
-
-
----
----
-
-# [0.3.3](https://github.com/davidsowerby/gitPlus/tree/0.3.3) (2016-03-27)
-
-## Summary
-
-- Fix [24](https://github.com/davidsowerby/gitplus/issues/24) Default template renamed 'markdown.vm'
-- Fix [23](https://github.com/davidsowerby/gitplus/issues/23) and Fix [22](https://github.com/davidsowerby/gitplus/issues/22) CreateFullSetup added to GitPlus
-
-
-## Issues closed
-
-### Quality
-- [22](https://github.com/davidsowerby/gitplus/issues/22) Fix broken tests
- 
-
-### Enhancements
-- [23](https://github.com/davidsowerby/gitplus/issues/23) CreateFullSetup
- 
-
-### Tasks
-- [24](https://github.com/davidsowerby/gitplus/issues/24) change template name to reflect that it is Markdown output
- 
-
-
-## Detail
-
-Fix [24](https://github.com/davidsowerby/gitplus/issues/24) Default template renamed 'markdown.vm'
-
-Constant ChangeLog.DEFAULT_TEMPLATE added
-
-
----
-
-Fix [23](https://github.com/davidsowerby/gitplus/issues/23) and Fix [22](https://github.com/davidsowerby/gitplus/issues/22) CreateFullSetup added to GitPlus
-
-GitPlus.createFullSetup combines creation of local and remote repos, setting origin etc
- This simplified fixing the integration tests
 
 
 ---
