@@ -1,8 +1,8 @@
 
-# Change Log for gitPlus
+# Change Log for gitplus
 
 
-# [0.27.2.0.f5f8f0e](https://github.com/davidsowerby/gitPlus/tree/0.27.2.0.f5f8f0e) (2017-06-12)
+# [0.27.2.0.f5f8f0e](https://github.com/davidsowerby/gitplus/tree/0.27.2.0.f5f8f0e) (2017-06-12)
 
 ## Summary
 
@@ -20,7 +20,7 @@ Update kaytee-plugin to 0.11.3.0
 ---
 ---
 
-# [0.27.1.0.79b9406](https://github.com/davidsowerby/gitPlus/tree/0.27.1.0.79b9406) (2017-06-12)
+# [0.27.1.0.79b9406](https://github.com/davidsowerby/gitplus/tree/0.27.1.0.79b9406) (2017-06-12)
 
 ## Summary
 
@@ -44,7 +44,7 @@ Disabled merge to master - failed for no obvious reason, manual merge succeeded
 ---
 ---
 
-# [0.27.1.0.cbe99aa](https://github.com/davidsowerby/gitPlus/tree/0.27.1.0.cbe99aa) (2017-06-12)
+# [0.27.1.0.cbe99aa](https://github.com/davidsowerby/gitplus/tree/0.27.1.0.cbe99aa) (2017-06-12)
 
 ## Summary
 
@@ -74,7 +74,7 @@ Also updated KayTee plugin
 ---
 ---
 
-# [0.26.3.88](https://github.com/davidsowerby/gitPlus/tree/0.26.3.88) (2017-05-25)
+# [0.26.3.88](https://github.com/davidsowerby/gitplus/tree/0.26.3.88) (2017-05-25)
 
 ## Summary
 
@@ -92,7 +92,7 @@ Expanded exception message for Git repo not initialised
 ---
 ---
 
-# [0.26.2.87](https://github.com/davidsowerby/gitPlus/tree/0.26.2.87) (2017-05-24)
+# [0.26.2.87](https://github.com/davidsowerby/gitplus/tree/0.26.2.87) (2017-05-24)
 
 ## Summary
 
@@ -116,7 +116,7 @@ Additional debug logging, update simplycd-lifecycle and its configuration
 ---
 ---
 
-# [0.26.0.85](https://github.com/davidsowerby/gitPlus/tree/0.26.0.85) (2017-05-21)
+# [0.26.0.85](https://github.com/davidsowerby/gitplus/tree/0.26.0.85) (2017-05-21)
 
 ## Summary
 
@@ -148,7 +148,7 @@ Fix [125](https://github.com/davidsowerby/gitplus/issues/125) GitLocal.mergeBran
 ---
 ---
 
-# [0.25.0.84](https://github.com/davidsowerby/gitPlus/tree/0.25.0.84) (2017-05-19)
+# [0.25.0.84](https://github.com/davidsowerby/gitplus/tree/0.25.0.84) (2017-05-19)
 
 ## Summary
 
@@ -176,7 +176,7 @@ Moved point of config debug output, it was mis-leading before preparation comple
 ---
 ---
 
-# [0.24.6.81](https://github.com/davidsowerby/gitPlus/tree/0.24.6.81) (2017-05-17)
+# [0.24.6.81](https://github.com/davidsowerby/gitplus/tree/0.24.6.81) (2017-05-17)
 
 ## Summary
 
@@ -194,7 +194,7 @@ Additional debug logging, including configuration at time of GitPlus.execute()
 ---
 ---
 
-# [0.24.5.80](https://github.com/davidsowerby/gitPlus/tree/0.24.5.80) (2017-05-16)
+# [0.24.5.80](https://github.com/davidsowerby/gitplus/tree/0.24.5.80) (2017-05-16)
 
 ## Summary
 
@@ -254,7 +254,7 @@ Also Fix [118](https://github.com/davidsowerby/gitplus/issues/118) Logging to co
 ---
 ---
 
-# [0.24.0.75](https://github.com/davidsowerby/gitPlus/tree/0.24.0.75) (2017-05-08)
+# [0.24.0.75](https://github.com/davidsowerby/gitplus/tree/0.24.0.75) (2017-05-08)
 
 ## Summary
 
@@ -307,7 +307,7 @@ short() added to GitSHA
 ---
 ---
 
-# [0.19.2.70](https://github.com/davidsowerby/gitPlus/tree/0.19.2.70) (2016-12-30)
+# [0.19.2.70](https://github.com/davidsowerby/gitplus/tree/0.19.2.70) (2016-12-30)
 
 ## Summary
 
@@ -331,7 +331,7 @@ Gradle updated to v3.2.1
 ---
 ---
 
-# [0.19.1.69](https://github.com/davidsowerby/gitPlus/tree/0.19.1.69) (2016-12-30)
+# [0.19.1.69](https://github.com/davidsowerby/gitplus/tree/0.19.1.69) (2016-12-30)
 
 ## Summary
 
@@ -372,7 +372,7 @@ Tests improved to verify exception messages correct
 ---
 ---
 
-# [0.19.0.68](https://github.com/davidsowerby/gitPlus/tree/0.19.0.68) (2016-12-27)
+# [0.19.0.68](https://github.com/davidsowerby/gitplus/tree/0.19.0.68) (2016-12-27)
 
 ## Summary
 
@@ -394,7 +394,7 @@ Fix [109](https://github.com/davidsowerby/gitplus/issues/109) tag() sets both na
 ---
 ---
 
-# [0.18.4.67](https://github.com/davidsowerby/gitPlus/tree/0.18.4.67) (2016-12-24)
+# [0.18.4.67](https://github.com/davidsowerby/gitplus/tree/0.18.4.67) (2016-12-24)
 
 ## Summary
 
@@ -416,7 +416,7 @@ Fix [107](https://github.com/davidsowerby/gitplus/issues/107) WikiLocal does not
 ---
 ---
 
-# [0.18.3.66](https://github.com/davidsowerby/gitPlus/tree/0.18.3.66) (2016-12-22)
+# [0.18.3.66](https://github.com/davidsowerby/gitplus/tree/0.18.3.66) (2016-12-22)
 
 ## Summary
 
@@ -438,7 +438,7 @@ Fix [106](https://github.com/davidsowerby/gitplus/issues/106) Allow GitLocal.clo
 ---
 ---
 
-# [0.18.2.65](https://github.com/davidsowerby/gitPlus/tree/0.18.2.65) (2016-12-22)
+# [0.18.2.65](https://github.com/davidsowerby/gitplus/tree/0.18.2.65) (2016-12-22)
 
 ## Summary
 
@@ -462,7 +462,7 @@ There is no equivalent method in GitLocalConfiguration
 ---
 ---
 
-# [0.18.1.64](https://github.com/davidsowerby/gitPlus/tree/0.18.1.64) (2016-12-22)
+# [0.18.1.64](https://github.com/davidsowerby/gitplus/tree/0.18.1.64) (2016-12-22)
 
 ## Summary
 
@@ -490,7 +490,7 @@ Fix [104](https://github.com/davidsowerby/gitplus/issues/104) Configuration vali
 ---
 ---
 
-# [0.18.0.63](https://github.com/davidsowerby/gitPlus/tree/0.18.0.63) (2016-12-22)
+# [0.18.0.63](https://github.com/davidsowerby/gitplus/tree/0.18.0.63) (2016-12-22)
 
 ## Summary
 
@@ -518,7 +518,7 @@ Added some tests
 ---
 ---
 
-# [0.18.0.62](https://github.com/davidsowerby/gitPlus/tree/0.18.0.62) (2016-12-21)
+# [0.18.0.62](https://github.com/davidsowerby/gitplus/tree/0.18.0.62) (2016-12-21)
 
 ## Summary
 
@@ -540,7 +540,7 @@ Fix [83](https://github.com/davidsowerby/gitplus/issues/83) GitPlusFactory provi
 ---
 ---
 
-# [0.17.0.61](https://github.com/davidsowerby/gitPlus/tree/0.17.0.61) (2016-12-04)
+# [0.17.0.61](https://github.com/davidsowerby/gitplus/tree/0.17.0.61) (2016-12-04)
 
 ## Summary
 
@@ -562,7 +562,7 @@ Fix [101](https://github.com/davidsowerby/gitplus/issues/101) Properties file do
 ---
 ---
 
-# [0.17.0.60](https://github.com/davidsowerby/gitPlus/tree/0.17.0.60) (2016-11-30)
+# [0.17.0.60](https://github.com/davidsowerby/gitplus/tree/0.17.0.60) (2016-11-30)
 
 ## Summary
 
@@ -619,7 +619,7 @@ Also removed 'markdown.vm', left behind from separation of `ChangeLog`
 ---
 ---
 
-# [0.17.0.59](https://github.com/davidsowerby/gitPlus/tree/0.17.0.59) (2016-11-18)
+# [0.17.0.59](https://github.com/davidsowerby/gitplus/tree/0.17.0.59) (2016-11-18)
 
 ## Summary
 
@@ -644,7 +644,7 @@ Gradle updated to 1.0.5-2
 ---
 ---
 
-# [0.16.2.58](https://github.com/davidsowerby/gitPlus/tree/0.16.2.58) (2016-11-17)
+# [0.16.2.58](https://github.com/davidsowerby/gitplus/tree/0.16.2.58) (2016-11-17)
 
 ## Summary
 
@@ -666,7 +666,7 @@ Fix [91](https://github.com/davidsowerby/gitplus/issues/91) Default GitRemote de
 ---
 ---
 
-# [0.16.1.57](https://github.com/davidsowerby/gitPlus/tree/0.16.1.57) (2016-11-14)
+# [0.16.1.57](https://github.com/davidsowerby/gitplus/tree/0.16.1.57) (2016-11-14)
 
 ## Summary
 
@@ -690,7 +690,7 @@ Enable construction of test instances without the challenge of using RevCommit
 ---
 ---
 
-# [0.16.0.56](https://github.com/davidsowerby/gitPlus/tree/0.16.0.56) (2016-11-11)
+# [0.16.0.56](https://github.com/davidsowerby/gitplus/tree/0.16.0.56) (2016-11-11)
 
 ## Summary
 
@@ -714,7 +714,7 @@ As part of the GitLocal.init() process, once Git init has been performed, Projec
 ---
 ---
 
-# [0.15.3.55](https://github.com/davidsowerby/gitPlus/tree/0.15.3.55) (2016-11-10)
+# [0.15.3.55](https://github.com/davidsowerby/gitplus/tree/0.15.3.55) (2016-11-10)
 
 ## Summary
 
@@ -738,7 +738,7 @@ By default, file delete is refused
 ---
 ---
 
-# [0.15.2.54](https://github.com/davidsowerby/gitPlus/tree/0.15.2.54) (2016-11-09)
+# [0.15.2.54](https://github.com/davidsowerby/gitplus/tree/0.15.2.54) (2016-11-09)
 
 ## Summary
 
@@ -762,7 +762,7 @@ Deprecated calls replaced
 ---
 ---
 
-# [0.15.1.53](https://github.com/davidsowerby/gitPlus/tree/0.15.1.53) (2016-11-09)
+# [0.15.1.53](https://github.com/davidsowerby/gitplus/tree/0.15.1.53) (2016-11-09)
 
 ## Summary
 
@@ -786,7 +786,7 @@ Removed unused entries left behind from separating GitPlus, project creation and
 ---
 ---
 
-# [0.15.1.52](https://github.com/davidsowerby/gitPlus/tree/0.15.1.52) (2016-11-09)
+# [0.15.1.52](https://github.com/davidsowerby/gitplus/tree/0.15.1.52) (2016-11-09)
 
 ## Summary
 
@@ -808,7 +808,7 @@ Fix [81](https://github.com/davidsowerby/gitplus/issues/81) Upgrade to kotlin 1.
 ---
 ---
 
-# [0.15.0.51](https://github.com/davidsowerby/gitPlus/tree/0.15.0.51) (2016-11-09)
+# [0.15.0.51](https://github.com/davidsowerby/gitplus/tree/0.15.0.51) (2016-11-09)
 
 ## Summary
 
@@ -847,7 +847,7 @@ Trying an rst index file to see if that resolves the issue
 ---
 ---
 
-# [0.15.0.49](https://github.com/davidsowerby/gitPlus/tree/0.15.0.49) (2016-11-07)
+# [0.15.0.49](https://github.com/davidsowerby/gitplus/tree/0.15.0.49) (2016-11-07)
 
 ## Summary
 
@@ -872,7 +872,7 @@ Validation throws exception if, after the above, local.projectName, remote.repoU
 ---
 ---
 
-# [0.15.0.48](https://github.com/davidsowerby/gitPlus/tree/0.15.0.48) (2016-11-07)
+# [0.15.0.48](https://github.com/davidsowerby/gitplus/tree/0.15.0.48) (2016-11-07)
 
 ## Summary
 
@@ -987,7 +987,7 @@ Fix [68](https://github.com/davidsowerby/gitplus/issues/68) task syntax correcte
 ---
 ---
 
-# [0.14.1.42](https://github.com/davidsowerby/gitPlus/tree/0.14.1.42) (2016-09-25)
+# [0.14.1.42](https://github.com/davidsowerby/gitplus/tree/0.14.1.42) (2016-09-25)
 
 ## Summary
 
@@ -1012,7 +1012,7 @@ Use ElementFactory to create an instance of GradleFile
 ---
 ---
 
-# [0.13.22](https://github.com/davidsowerby/gitPlus/tree/0.13.22) (2016-08-02)
+# [0.13.22](https://github.com/davidsowerby/gitplus/tree/0.13.22) (2016-08-02)
 
 ## Summary
 
@@ -1036,7 +1036,7 @@ Functionality added to GitLocal
 ---
 ---
 
-# [0.12.21](https://github.com/davidsowerby/gitPlus/tree/0.12.21) (2016-05-18)
+# [0.12.21](https://github.com/davidsowerby/gitplus/tree/0.12.21) (2016-05-18)
 
 ## Summary
 
@@ -1060,7 +1060,7 @@ Fix [55](https://github.com/davidsowerby/gitplus/issues/55) JavaSpockProjectCrea
 ---
 ---
 
-# [0.12.20](https://github.com/davidsowerby/gitPlus/tree/0.12.20) (2016-04-24)
+# [0.12.20](https://github.com/davidsowerby/gitplus/tree/0.12.20) (2016-04-24)
 
 ## Summary
 
@@ -1088,7 +1088,7 @@ Fix [50](https://github.com/davidsowerby/gitplus/issues/50) GitPlus latestRemote
 ---
 ---
 
-# [0.11.19](https://github.com/davidsowerby/gitPlus/tree/0.11.19) (2016-04-24)
+# [0.11.19](https://github.com/davidsowerby/gitplus/tree/0.11.19) (2016-04-24)
 
 ## Summary
 
@@ -1106,7 +1106,7 @@ Corrected version in build.gradle
 ---
 ---
 
-# [0.11.18](https://github.com/davidsowerby/gitPlus/tree/0.11.18) (2016-04-24)
+# [0.11.18](https://github.com/davidsowerby/gitplus/tree/0.11.18) (2016-04-24)
 
 ## Summary
 
@@ -1130,7 +1130,7 @@ ProjectCreator implementation for Java code and Spock testing
 ---
 ---
 
-# [0.10.17](https://github.com/davidsowerby/gitPlus/tree/0.10.17) (2016-04-21)
+# [0.10.17](https://github.com/davidsowerby/gitplus/tree/0.10.17) (2016-04-21)
 
 ## Summary
 
@@ -1163,7 +1163,7 @@ Wiki docs will need to be deleted manually
 ---
 ---
 
-# [0.9.16](https://github.com/davidsowerby/gitPlus/tree/0.9.16) (2016-04-19)
+# [0.9.16](https://github.com/davidsowerby/gitplus/tree/0.9.16) (2016-04-19)
 
 ## Summary
 
@@ -1208,7 +1208,7 @@ Refactored to uk.q3c.build
 ---
 ---
 
-# [0.9.13](https://github.com/davidsowerby/gitPlus/tree/0.9.13) (2016-04-10)
+# [0.9.13](https://github.com/davidsowerby/gitplus/tree/0.9.13) (2016-04-10)
 
 ## Summary
 
@@ -1232,7 +1232,7 @@ If change log is output to wiki, it is automatically pushed to remote.  This doe
 ---
 ---
 
-# [0.9.12](https://github.com/davidsowerby/gitPlus/tree/0.9.12) (2016-04-10)
+# [0.9.12](https://github.com/davidsowerby/gitplus/tree/0.9.12) (2016-04-10)
 
 ## Summary
 
@@ -1295,7 +1295,7 @@ From ChangeLog to ChangeLogConfiguration
 ---
 ---
 
-# [0.9.11](https://github.com/davidsowerby/gitPlus/tree/0.9.11) (2016-04-09)
+# [0.9.11](https://github.com/davidsowerby/gitplus/tree/0.9.11) (2016-04-09)
 
 ## Summary
 
@@ -1320,7 +1320,7 @@ A FileDeleteApprover is added to reduce risk of accidental forced delete of some
 ---
 ---
 
-# [0.8.10](https://github.com/davidsowerby/gitPlus/tree/0.8.10) (2016-04-09)
+# [0.8.10](https://github.com/davidsowerby/gitplus/tree/0.8.10) (2016-04-09)
 
 ## Summary
 
@@ -1354,7 +1354,7 @@ Fix [30](https://github.com/davidsowerby/gitplus/issues/30) Switched GitHub impl
 ---
 ---
 
-# [0.8.9](https://github.com/davidsowerby/gitPlus/tree/0.8.9) (2016-04-05)
+# [0.8.9](https://github.com/davidsowerby/gitplus/tree/0.8.9) (2016-04-05)
 
 ## Summary
 
@@ -1378,7 +1378,7 @@ Unless specified directly, tagger name and email are loaded via BuildPropertiesL
 ---
 ---
 
-# [0.7.8](https://github.com/davidsowerby/gitPlus/tree/0.7.8) (2016-04-05)
+# [0.7.8](https://github.com/davidsowerby/gitplus/tree/0.7.8) (2016-04-05)
 
 ## Summary
 
@@ -1402,7 +1402,7 @@ Varargs 'labels' param in createIssue
 ---
 ---
 
-# [0.7.7](https://github.com/davidsowerby/gitPlus/tree/0.7.7) (2016-04-05)
+# [0.7.7](https://github.com/davidsowerby/gitplus/tree/0.7.7) (2016-04-05)
 
 ## Summary
 
@@ -1440,7 +1440,7 @@ The url structure for reference to the current build tag resolves to tagUrl/deve
 ---
 ---
 
-# [0.6.6](https://github.com/davidsowerby/gitPlus/tree/0.6.6) (2016-04-03)
+# [0.6.6](https://github.com/davidsowerby/gitplus/tree/0.6.6) (2016-04-03)
 
 ## Summary
 
@@ -1486,7 +1486,7 @@ Correctly manage FileInputStream
 ---
 ---
 
-# [0.5.5](https://github.com/davidsowerby/gitPlus/tree/0.5.5) (2016-04-01)
+# [0.5.5](https://github.com/davidsowerby/gitplus/tree/0.5.5) (2016-04-01)
 
 ## Summary
 
@@ -1522,7 +1522,7 @@ Any commit contain an 'exclusion tag' is ignored by the ```ChangeLog```.  The de
 ---
 ---
 
-# [0.5.4](https://github.com/davidsowerby/gitPlus/tree/0.5.4) (2016-03-31)
+# [0.5.4](https://github.com/davidsowerby/gitplus/tree/0.5.4) (2016-03-31)
 
 ## Summary
 
