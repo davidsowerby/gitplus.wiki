@@ -2,6 +2,79 @@
 # Change Log for gitplus
 
 
+# [0.29.0.0.c862b83](https://github.com/davidsowerby/gitplus/tree/0.29.0.0.c862b83) (2017-06-26)
+
+## Summary
+
+- Fix [138](https://github.com/davidsowerby/gitplus/issues/138) Additional convenience methods added for common configurations
+- Fix [137](https://github.com/davidsowerby/gitplus/issues/137) remote.verifyFromLocal() replaces local.verifyRemoteFromLocal()
+- kaytee plugin to 0.12.4.0
+- Fix [129](https://github.com/davidsowerby/gitplus/issues/129) and Fix [134](https://github.com/davidsowerby/gitplus/issues/134) Update JGit
+- Fix [135](https://github.com/davidsowerby/gitplus/issues/135) Added pull with specific branch
+- kaytee plugin to 0.12.2.0
+- Fix [130](https://github.com/davidsowerby/gitplus/issues/130) 'latestCommit' renamed 'headCommit'.  Logic in GitLocal.headCommit simplified
+
+
+## Issues closed
+
+### Quality
+- [130](https://github.com/davidsowerby/gitplus/issues/130) 'latestCommit' should be 'headCommit' - all variations
+ 
+
+### Enhancements
+- [135](https://github.com/davidsowerby/gitplus/issues/135) Add pull with specific branch
+- [137](https://github.com/davidsowerby/gitplus/issues/137) GitPlus.local.verifyRemoteFromLocal should be GitPlus.remote.verifyFromLocal
+ 
+
+### Tasks
+- [129](https://github.com/davidsowerby/gitplus/issues/129) org.eclipse.jgit:org.eclipse.jgit 4.7.1.201706071930-r
+- [134](https://github.com/davidsowerby/gitplus/issues/134) org.eclipse.jgit:org.eclipse.jgit 4.8.0.201706111038-r
+- [138](https://github.com/davidsowerby/gitplus/issues/138) com.jcabi:jcabi-github 0.32
+ 
+
+
+## Detail
+
+Fix [138](https://github.com/davidsowerby/gitplus/issues/138) Additional convenience methods added for common configurations
+
+kaytee plugin to 0.12.8.0
+
+
+---
+
+Fix [137](https://github.com/davidsowerby/gitplus/issues/137) remote.verifyFromLocal() replaces local.verifyRemoteFromLocal()
+
+kaytee plugin to 0.12.7.0
+
+
+---
+
+kaytee plugin to 0.12.4.0
+
+
+---
+
+Fix [129](https://github.com/davidsowerby/gitplus/issues/129) and Fix [134](https://github.com/davidsowerby/gitplus/issues/134) Update JGit
+
+
+---
+
+Fix [135](https://github.com/davidsowerby/gitplus/issues/135) Added pull with specific branch
+
+
+---
+
+kaytee plugin to 0.12.2.0
+
+
+---
+
+Fix [130](https://github.com/davidsowerby/gitplus/issues/130) 'latestCommit' renamed 'headCommit'.  Logic in GitLocal.headCommit simplified
+
+
+---
+---
+
 # [0.27.2.0.f5f8f0e](https://github.com/davidsowerby/gitplus/tree/0.27.2.0.f5f8f0e) (2017-06-12)
 
 ## Summary
@@ -1517,61 +1590,6 @@ GitLocalProvider provides instances of GitLocal
 Fix [10](https://github.com/davidsowerby/gitplus/issues/10) Commit exclusion tags
 
 Any commit contain an 'exclusion tag' is ignored by the ```ChangeLog```.  The default '{{' and '}}' tag markers can be redefined in ```ChangeLogConfiguration``` and the exclusion tags themselves can aslo be defined in configuration (the default is just 'javadoc', so the default configuration will ignore all commits which contain '{{javadoc}}'
-
-
----
----
-
-# [0.5.4](https://github.com/davidsowerby/gitplus/tree/0.5.4) (2016-03-31)
-
-## Summary
-
-- Fix [9](https://github.com/davidsowerby/gitplus/issues/9) Include wiki
-- Fix [17](https://github.com/davidsowerby/gitplus/issues/17) Duplicate issues eliminated
-- Fix [7](https://github.com/davidsowerby/gitplus/issues/7) Pull requests included
-- Fix [21](https://github.com/davidsowerby/gitplus/issues/21) Issues in Change Log grouped in same order as configured
-
-
-## Issues closed
-
-### Enhancements
-- [17](https://github.com/davidsowerby/gitplus/issues/17) Duplicate issues should be suppressed
- 
-
-### Tasks
-- [21](https://github.com/davidsowerby/gitplus/issues/21) Group order
-- [7](https://github.com/davidsowerby/gitplus/issues/7) group Pull requests for separate reporting
-- [9](https://github.com/davidsowerby/gitplus/issues/9) Push changelog to wiki
- 
-
-
-## Detail
-
-Fix [9](https://github.com/davidsowerby/gitplus/issues/9) Include wiki
-
-A second GitLocal instance is used to control the wiki repository.  Unfortunately the GitHub API does not provide a way to create the first wiki page, which means that manual intervention is required until that first page is created.
-
-ChangeLogConfiguration simplifies the selection of a target output directory with the  ```OutputTarget``` enum - which includes options such as PROJECT_ROOT, WIKI_ROOT and others
-
-
----
-
-Fix [17](https://github.com/davidsowerby/gitplus/issues/17) Duplicate issues eliminated
-
-Duplicated issues within a group are suppressed.  This was actually fixed by [15](https://github.com/davidsowerby/gitplus/issues/15), with the use of TreeSet<Issue> and appropriate Issue comparison.
-This commit just adds a test
-
-
----
-
-Fix [7](https://github.com/davidsowerby/gitplus/issues/7) Pull requests included
-
-Pull requests are captured separately from GitHub issues, but merged back into the Issue groups so that their appearance can be controlled through configuration
-
-
----
-
-Fix [21](https://github.com/davidsowerby/gitplus/issues/21) Issues in Change Log grouped in same order as configured
 
 
 ---
