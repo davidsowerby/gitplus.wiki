@@ -2,6 +2,40 @@
 # Change Log for gitplus
 
 
+# [0.29.2.1.d3355a7](https://github.com/davidsowerby/gitplus/tree/0.29.2.1.d3355a7) (2017-07-24)
+
+## Summary
+
+- kaytee-plugin to 0.15.2.0
+- Fix [138](https://github.com/davidsowerby/gitplus/issues/138) Updated jcabi-github to 0.32 and Kotlin to 1.1.3-2
+- Updated Kotlin to 1.1.3
+
+
+## Issues closed
+
+### Tasks
+- [138](https://github.com/davidsowerby/gitplus/issues/138) com.jcabi:jcabi-github 0.32
+ 
+
+
+## Detail
+
+kaytee-plugin to 0.15.2.0
+
+
+---
+
+Fix [138](https://github.com/davidsowerby/gitplus/issues/138) Updated jcabi-github to 0.32 and Kotlin to 1.1.3-2
+
+
+---
+
+Updated Kotlin to 1.1.3
+
+
+---
+---
+
 # [0.29.0.0.c862b83](https://github.com/davidsowerby/gitplus/tree/0.29.0.0.c862b83) (2017-06-26)
 
 ## Summary
@@ -1554,42 +1588,6 @@ Although this does not change the GitLocal API as reported in [27](https://githu
 Fix [28](https://github.com/davidsowerby/gitplus/issues/28) Try with resources for UserHomeBuildPropertiesLoader
 
 Correctly manage FileInputStream
-
-
----
----
-
-# [0.5.5](https://github.com/davidsowerby/gitplus/tree/0.5.5) (2016-04-01)
-
-## Summary
-
-- Fix [29](https://github.com/davidsowerby/gitplus/issues/29) Simplified GitPlus constructor
-- Fix [10](https://github.com/davidsowerby/gitplus/issues/10) Commit exclusion tags
-
-
-## Issues closed
-
-### Quality
-- [29](https://github.com/davidsowerby/gitplus/issues/29) GitPlus constructor - parameters too complicated
- 
-
-### Enhancements
-- [10](https://github.com/davidsowerby/gitplus/issues/10) Commit message conventions?
- 
-
-
-## Detail
-
-Fix [29](https://github.com/davidsowerby/gitplus/issues/29) Simplified GitPlus constructor
-
-GitLocalProvider provides instances of GitLocal
-
-
----
-
-Fix [10](https://github.com/davidsowerby/gitplus/issues/10) Commit exclusion tags
-
-Any commit contain an 'exclusion tag' is ignored by the ```ChangeLog```.  The default '{{' and '}}' tag markers can be redefined in ```ChangeLogConfiguration``` and the exclusion tags themselves can aslo be defined in configuration (the default is just 'javadoc', so the default configuration will ignore all commits which contain '{{javadoc}}'
 
 
 ---
