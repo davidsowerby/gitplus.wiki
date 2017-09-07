@@ -2,6 +2,28 @@
 # Change Log for gitplus
 
 
+# [0.29.3.0.222ca19](https://github.com/davidsowerby/gitplus/tree/0.29.3.0.222ca19) (2017-07-24)
+
+## Summary
+
+- Fix [139](https://github.com/davidsowerby/gitplus/issues/139) AssertionError caught when issue number or repo is incorrect, and GitRemoteException thrown
+
+
+## Issues closed
+
+### Fixes
+- [139](https://github.com/davidsowerby/gitplus/issues/139) GitHubRemote.getIssue() with incorrect repo or issue number throws AssertionError
+ 
+
+
+## Detail
+
+Fix [139](https://github.com/davidsowerby/gitplus/issues/139) AssertionError caught when issue number or repo is incorrect, and GitRemoteException thrown
+
+
+---
+---
+
 # [0.29.2.1.d3355a7](https://github.com/davidsowerby/gitplus/tree/0.29.2.1.d3355a7) (2017-07-24)
 
 ## Summary
@@ -1542,52 +1564,6 @@ Users who do not want this could circumvent by using a single API token (with al
 Fix [14](https://github.com/davidsowerby/gitplus/issues/14) CurrentBuildTag returns 'develop'
 
 The url structure for reference to the current build tag resolves to tagUrl/develop
-
-
----
----
-
-# [0.6.6](https://github.com/davidsowerby/gitplus/tree/0.6.6) (2016-04-03)
-
-## Summary
-
-- Fix [6](https://github.com/davidsowerby/gitplus/issues/6) Specify version for ChangeLog
-- Fix [27](https://github.com/davidsowerby/gitplus/issues/27) Push methods added to GitPlus
-- Fix [28](https://github.com/davidsowerby/gitplus/issues/28) Try with resources for UserHomeBuildPropertiesLoader
-
-
-## Issues closed
-
-### Quality
-- [28](https://github.com/davidsowerby/gitplus/issues/28) Method may fail to close stream in UserHomeBuildPropertiesLoader.load()
- 
-
-### Enhancements
-- [27](https://github.com/davidsowerby/gitplus/issues/27) GitLocal.push() requires GitRemote as parameter
-- [6](https://github.com/davidsowerby/gitplus/issues/6) Specify range of versions for changelog
- 
-
-
-## Detail
-
-Fix [6](https://github.com/davidsowerby/gitplus/issues/6) Specify version for ChangeLog
-
-ChangeLogConfiguration has fromVersion, toVersion and numberOfVersions added.  ChangeLog can be generated from latest commit, latest version or specified version.  It can be limited to a specific version, or a specific number of versions
-
-
----
-
-Fix [27](https://github.com/davidsowerby/gitplus/issues/27) Push methods added to GitPlus
-
-Push clearly involves both GitLocal and GitRemote, and it therefore makes more sense to push from GitPlus - ```push``` and ```pushWiki``` methods added.
-Although this does not change the GitLocal API as reported in [27](https://github.com/davidsowerby/gitplus/issues/27), it provides a better way of accessing push.
-
-
----
-
-Fix [28](https://github.com/davidsowerby/gitplus/issues/28) Try with resources for UserHomeBuildPropertiesLoader
-
-Correctly manage FileInputStream
 
 
 ---
