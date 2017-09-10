@@ -2,6 +2,67 @@
 # Change Log for gitplus
 
 
+# [0.30.0.0](https://github.com/davidsowerby/gitplus/tree/0.30.0.0) (2017-09-07)
+
+## Summary
+
+- Fix [146](https://github.com/davidsowerby/gitplus/issues/146) API keys called only when needed
+- Fix [148](https://github.com/davidsowerby/gitplus/issues/148) Readme and GitHub info updated
+- Fix [145](https://github.com/davidsowerby/gitplus/issues/145) Version property added to local and remote configurations
+- Fix [147](https://github.com/davidsowerby/gitplus/issues/147) Dependencies updated, all now at latest.  Tests amended to reflect a change in clone behaviour
+
+
+## Issues closed
+
+### Enhancements
+- [132](https://github.com/davidsowerby/gitplus/issues/132) Provide a mock GitPlus
+- [141](https://github.com/davidsowerby/gitplus/issues/141) FileBuildPropertiesLoader should look for GRADLE_HOME
+- [142](https://github.com/davidsowerby/gitplus/issues/142) Should be able to circumvent FileBuildPropertiesLoader
+- [144](https://github.com/davidsowerby/gitplus/issues/144) config should have apikKeyLocation
+- [145](https://github.com/davidsowerby/gitplus/issues/145) add a config version
+- [146](https://github.com/davidsowerby/gitplus/issues/146) load api keys only when needed
+- [88](https://github.com/davidsowerby/gitplus/issues/88) FileBuildPropertiesLoader should allow other file sources
+ 
+
+### Tasks
+- [147](https://github.com/davidsowerby/gitplus/issues/147) check dependency versions
+- [148](https://github.com/davidsowerby/gitplus/issues/148) Update Readme and GitHub info
+ 
+
+
+## Detail
+
+Fix [146](https://github.com/davidsowerby/gitplus/issues/146) API keys called only when needed
+
+GitPlus now manages access to API (and other properties) instead of GitRemote
+GitLocal and GitRemote have a new 'parent' property pointing them back to their parent GitPlus instance
+Fix [88](https://github.com/davidsowerby/gitplus/issues/88), Fix [144](https://github.com/davidsowerby/gitplus/issues/144), Fix [142](https://github.com/davidsowerby/gitplus/issues/142), Fix [141](https://github.com/davidsowerby/gitplus/issues/141) GitPlus now has a GitPlusConfiguration and some methods to support loading properties from different sources, and different loader implementations if required
+
+Also:
+
+Fix [132](https://github.com/davidsowerby/gitplus/issues/132) several mock functions provided in the 'test' package
+
+
+---
+
+Fix [148](https://github.com/davidsowerby/gitplus/issues/148) Readme and GitHub info updated
+
+
+---
+
+Fix [145](https://github.com/davidsowerby/gitplus/issues/145) Version property added to local and remote configurations
+
+
+---
+
+Fix [147](https://github.com/davidsowerby/gitplus/issues/147) Dependencies updated, all now at latest.  Tests amended to reflect a change in clone behaviour
+
+Tests which previously passed (even when run on earlier versions) were failing becuase of a change in behaviour.  Previously, a clone would result in having the default branch checked out, but it seems now that it is the 'master' branch which is checked out, even if, say, 'develop' is the default.  The puzzle is how or when this changed
+
+
+---
+---
+
 # [0.29.3.0.222ca19](https://github.com/davidsowerby/gitplus/tree/0.29.3.0.222ca19) (2017-07-24)
 
 ## Summary
@@ -1526,44 +1587,6 @@ Unless specified directly, tagger name and email are loaded via BuildPropertiesL
 Fix [26](https://github.com/davidsowerby/gitplus/issues/26) Issue can have multiple labels
 
 Varargs 'labels' param in createIssue
-
-
----
----
-
-# [0.7.7](https://github.com/davidsowerby/gitplus/tree/0.7.7) (2016-04-05)
-
-## Summary
-
-- Fix [12](https://github.com/davidsowerby/gitplus/issues/12) Encourage use of separate API tokens
-- Fix [14](https://github.com/davidsowerby/gitplus/issues/14) CurrentBuildTag returns 'develop'
-
-
-## Issues closed
-
-### Fixes
-- [14](https://github.com/davidsowerby/gitplus/issues/14) Current Build hyperlink is broken
- 
-
-### Tasks
-- [12](https://github.com/davidsowerby/gitplus/issues/12) Encourage use of separate API token for delete repo
- 
-
-
-## Detail
-
-Fix [12](https://github.com/davidsowerby/gitplus/issues/12) Encourage use of separate API tokens
-
-API tokens are loaded via GitPlusConfiguration by a supplied or default BuildPropertiesLoader.  The token required is identified by TokenScope, which supports a restricted, a create repo and delete repo token.
-Users who do not want this could circumvent by using a single API token (with all privileges) for each property.
- RemoteRepoDeleteApprover can be used to provide a further level of protection against accidental deletion
-
-
----
-
-Fix [14](https://github.com/davidsowerby/gitplus/issues/14) CurrentBuildTag returns 'develop'
-
-The url structure for reference to the current build tag resolves to tagUrl/develop
 
 
 ---
