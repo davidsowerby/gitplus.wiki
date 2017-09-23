@@ -2,7 +2,44 @@
 # Change Log for gitplus
 
 
-# [0.32.0.0](https://github.com/davidsowerby/gitplus/tree/develop) (2017-09-22)
+# [0.32.1.2](https://github.com/davidsowerby/gitplus/tree/develop) (2017-09-23)
+
+## Summary
+
+- Fix [163](https://github.com/davidsowerby/gitplus/issues/163) Adjusted coverage complexity threshold, to be improved under another issue, see [161](https://github.com/davidsowerby/gitplus/issues/161)
+- Fix [160](https://github.com/davidsowerby/gitplus/issues/160) Corrected constructor in test
+- UrlParser available through GitPlus interface
+
+
+## Issues closed
+
+### Fixes
+- [160](https://github.com/davidsowerby/gitplus/issues/160) KayTee build: Unit Test failed
+- [163](https://github.com/davidsowerby/gitplus/issues/163) KayTee build: Unit Test failed
+ 
+
+
+## Detail
+
+Fix [163](https://github.com/davidsowerby/gitplus/issues/163) Adjusted coverage complexity threshold, to be improved under another issue, see [161](https://github.com/davidsowerby/gitplus/issues/161)
+
+
+---
+
+Fix [160](https://github.com/davidsowerby/gitplus/issues/160) Corrected constructor in test
+
+In integration test, reference to remote should have been gitPlusForSetup.remote.  Not clear how that could have passed previous test
+
+
+---
+
+UrlParser available through GitPlus interface
+
+
+---
+---
+
+# [0.32.0.0](https://github.com/davidsowerby/gitplus/tree/0.32.0.0) (2017-09-22)
 
 ## Summary
 
@@ -333,24 +370,6 @@ Updated kaytee-plugin.  Prepared for KayTee build, switched to new version numbe
 Fix [123](https://github.com/davidsowerby/gitplus/issues/123) validate() in GitLocalConfiguration and GitRemoteConfiguration take configuration object as parameter
 
 Also updated KayTee plugin
-
-
----
----
-
-# [0.26.3.88](https://github.com/davidsowerby/gitplus/tree/0.26.3.88) (2017-05-25)
-
-## Summary
-
-- Expanded exception message for Git repo not initialised
-
-
-## Issues closed
-   None
-
-## Detail
-
-Expanded exception message for Git repo not initialised
 
 
 ---
