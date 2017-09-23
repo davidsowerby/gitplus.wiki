@@ -2,7 +2,25 @@
 # Change Log for gitplus
 
 
-# [0.32.1.2](https://github.com/davidsowerby/gitplus/tree/develop) (2017-09-23)
+# [0.33.0.0](https://github.com/davidsowerby/gitplus/tree/develop) (2017-09-23)
+
+## Summary
+
+- fun toUrl() added to Descriptor
+
+
+## Issues closed
+   None
+
+## Detail
+
+fun toUrl() added to Descriptor
+
+
+---
+---
+
+# [0.32.1.2](https://github.com/davidsowerby/gitplus/tree/0.32.1.2) (2017-09-23)
 
 ## Summary
 
@@ -340,36 +358,6 @@ Bintray user defined
 ---
 
 Disabled merge to master - failed for no obvious reason, manual merge succeeded
-
-
----
----
-
-# [0.27.1.0.cbe99aa](https://github.com/davidsowerby/gitplus/tree/0.27.1.0.cbe99aa) (2017-06-12)
-
-## Summary
-
-- Updated kaytee-plugin.  Prepared for KayTee build, switched to new version numbering scheme
-- Fix [123](https://github.com/davidsowerby/gitplus/issues/123) validate() in GitLocalConfiguration and GitRemoteConfiguration take configuration object as parameter
-
-
-## Issues closed
-
-### Enhancements
-- [123](https://github.com/davidsowerby/gitplus/issues/123) Configuration.validate() should use configuration as parameter
- 
-
-
-## Detail
-
-Updated kaytee-plugin.  Prepared for KayTee build, switched to new version numbering scheme
-
-
----
-
-Fix [123](https://github.com/davidsowerby/gitplus/issues/123) validate() in GitLocalConfiguration and GitRemoteConfiguration take configuration object as parameter
-
-Also updated KayTee plugin
 
 
 ---
