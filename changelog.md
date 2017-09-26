@@ -2,7 +2,25 @@
 # Change Log for gitplus
 
 
-# [0.33.0.0](https://github.com/davidsowerby/gitplus/tree/develop) (2017-09-23)
+# [0.33.1.0](https://github.com/davidsowerby/gitplus/tree/develop) (2017-09-26)
+
+## Summary
+
+- Parameterless constructor for GPIssue, for use with Jackson
+
+
+## Issues closed
+   None
+
+## Detail
+
+Parameterless constructor for GPIssue, for use with Jackson
+
+
+---
+---
+
+# [0.33.0.0](https://github.com/davidsowerby/gitplus/tree/0.33.0.0) (2017-09-23)
 
 ## Summary
 
@@ -334,30 +352,6 @@ Fix [130](https://github.com/davidsowerby/gitplus/issues/130) 'latestCommit' ren
 ## Detail
 
 Update kaytee-plugin to 0.11.3.0
-
-
----
----
-
-# [0.27.1.0.79b9406](https://github.com/davidsowerby/gitplus/tree/0.27.1.0.79b9406) (2017-06-12)
-
-## Summary
-
-- Bintray user defined
-- Disabled merge to master - failed for no obvious reason, manual merge succeeded
-
-
-## Issues closed
-   None
-
-## Detail
-
-Bintray user defined
-
-
----
-
-Disabled merge to master - failed for no obvious reason, manual merge succeeded
 
 
 ---
