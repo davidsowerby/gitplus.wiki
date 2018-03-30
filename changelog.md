@@ -2,7 +2,57 @@
 # Change Log for gitplus
 
 
-# [0.33.1.0](https://github.com/davidsowerby/gitplus/tree/develop) (2017-09-26)
+# [0.35.0.1](https://github.com/davidsowerby/gitplus/tree/) (2018-03-30)
+
+## Summary
+
+- Updated kaytee plugin - was causing integration test failure, see [172](https://github.com/davidsowerby/gitplus/issues/172)
+- Updated kaytee plugin
+- Fix [171](https://github.com/davidsowerby/gitplus/issues/171) Check for GRADLE_USER_HOME, and if that's not found, user {user.home}/.gradle  (the Gradle default)
+- Fix [170](https://github.com/davidsowerby/gitplus/issues/170) Property keys changed to lowercase with hyphen
+- Update Gradle wrapper and Kotlin
+
+
+## Issues closed
+
+### Fixes
+- [170](https://github.com/davidsowerby/gitplus/issues/170) Github tokens not being read from gradle.properties
+ 
+
+### Quality
+- [171](https://github.com/davidsowerby/gitplus/issues/171) Loading from Gradle inconsistent with Gradle defaults
+ 
+
+
+## Detail
+
+Updated kaytee plugin - was causing integration test failure, see [172](https://github.com/davidsowerby/gitplus/issues/172)
+
+
+---
+
+Updated kaytee plugin
+
+
+---
+
+Fix [171](https://github.com/davidsowerby/gitplus/issues/171) Check for GRADLE_USER_HOME, and if that's not found, user {user.home}/.gradle  (the Gradle default)
+
+
+---
+
+Fix [170](https://github.com/davidsowerby/gitplus/issues/170) Property keys changed to lowercase with hyphen
+
+
+---
+
+Update Gradle wrapper and Kotlin
+
+
+---
+---
+
+# [0.33.1.0](https://github.com/davidsowerby/gitplus/tree/0.33.1.0) (2017-09-26)
 
 ## Summary
 
@@ -334,24 +384,6 @@ kaytee plugin to 0.12.2.0
 ---
 
 Fix [130](https://github.com/davidsowerby/gitplus/issues/130) 'latestCommit' renamed 'headCommit'.  Logic in GitLocal.headCommit simplified
-
-
----
----
-
-# [0.27.2.0.f5f8f0e](https://github.com/davidsowerby/gitplus/tree/0.27.2.0.f5f8f0e) (2017-06-12)
-
-## Summary
-
-- Update kaytee-plugin to 0.11.3.0
-
-
-## Issues closed
-   None
-
-## Detail
-
-Update kaytee-plugin to 0.11.3.0
 
 
 ---
